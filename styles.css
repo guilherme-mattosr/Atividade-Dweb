@@ -1,0 +1,27 @@
+
+p:hover {
+  background-color: lightgray; 
+}
+
+input:focus {
+  font-size: 1.15rem;     
+}
+
+tbody tr:nth-child(even) {
+  background-color: lightgray;
+
+
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse; 
+  padding: 8px;
+
+}
+
+
+table a {
+  background-color: lightblue;
+  border-radius: 3px;
+}
